@@ -160,8 +160,6 @@ replace the historical protocol or declare the main-study method frozen.
 - Select an appropriate agreement measure after the coding design is fixed.
 - Report limitations affecting reproducibility and interpretation.
 
-Independent review has not yet been arranged.
-
 ## Planned Deliverables
 
 - Research protocol and coding guide
