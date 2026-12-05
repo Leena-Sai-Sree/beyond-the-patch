@@ -27,3 +27,7 @@ The source register separates observation dates from the November 21 synthesis d
 The category-summary CSV calculates actionability and evidence maxima separately and lists all sources attaining each. Sources attaining a zero maximum are included for traceability; their presence is not corroboration of a broader absence claim.
 
 The sensitivity files contain seven separate MOVEit records and a recalculation with the accepted primary scores. Do not append those seven rows to the primary dataset without changing the scenario definition and identifying the resulting analysis.
+
+## December 4 decision
+
+The researcher accepted R21-01 for record L44228-N14-L04-05. Its original recovery score was 1/0. The November dataset already uses the accepted 0/0 in the comparison. The [December coding review](../analysis/pilot-coding-review-december.md) explains the source passage and the decision.
