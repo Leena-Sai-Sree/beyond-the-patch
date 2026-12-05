@@ -1,0 +1,5 @@
+# Beyond the Patch — December 5, 2026
+
+The [five-case paper](deliverables/five-case-pilot-report.md) reports the pilot findings, sensitivity analyses and limitations. The [coding review](analysis/pilot-coding-review-december.md) records the accepted Log4j decision and the four additional document grids. The [closure review record](deliverables/closure-review-record-december.md) translates the findings into questions a reviewer can use. The [presentation brief](deliverables/pilot-presentation-brief.md) summarizes the results for discussion.
+
+The current study covers five cases. The [extension selection rule](methodology/expansion-selection-2026-12-05.md), [20 initial observations](data/expansion-source-observations-2026-12-05.csv) and [source routes](research-notes/expansion-source-routes-2026-12-05.csv) document work toward a broader study. Complete document retrieval and scoring are outstanding for those cases. The paper is ready for supervisor review. Supervisor approval and formal submission have not been recorded.
