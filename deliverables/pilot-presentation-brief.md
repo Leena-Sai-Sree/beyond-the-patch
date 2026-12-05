@@ -8,7 +8,7 @@
 
 **Why the definition matters.** A Print Spooler deployment report can establish that a required configuration was applied. It leaves open whether earlier privileged activity on a specific server was examined.
 
-**Sensitivity.** Without the original PAN-OS S010 source, MOVEit is the sole positive technical case. The separate MOVEit extortion scenario names a closing authority. Its trigger is outside the primary scenario.
+**Sensitivity.** The primary analysis retains the historical coding for PAN-OS source S010. Excluding that unit because its exact original capture is unavailable reduces the number of cases with evidence for a technical response transition from two to one. MOVEit is the remaining case. The separate MOVEit extortion scenario names a closing authority. Its trigger is outside the primary scenario.
 
 **Practical contribution.** Record the remediation check, scope of investigation, technical disposition, residual uncertainty and named decision owner together. The proposed checklist has not been field-tested.
 
