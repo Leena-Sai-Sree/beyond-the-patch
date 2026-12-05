@@ -44,6 +44,14 @@ function verifySummaries(table,pool){
   }
  }
 }
+const expectedCases = ['P3400', 'M34362', 'O23397', 'P34527', 'L44228'];
+const expectedCategories = ['E1', 'E2', 'E3', 'E4', 'E5', 'E6', 'E7'];
+const expectedSummaryKeys = expectedCases.flatMap(caseId =>
+  expectedCategories.map(category => caseId + '|' + category)
+).sort();
+const actualSummaryKeys = summary.map(row => row.case_id + '|' + row.category).sort();
+assert.deepEqual(actualSummaryKeys, expectedSummaryKeys, 'Expected one summary row for every pilot case and category');
+
 verifySummaries(summary,records);verifySummaries(sensitivitySummary,[...records,...sensitivity]);
 assert.equal(sensitivity.length,7);assert(!records.some(r=>r.record_id.includes('-EXT-')));
 const m=records.find(r=>r.record_id==='M34362-007');assert.equal(m.actionability,'2');assert.equal(m.evidence_specificity,'3');assert.equal(m.original_actionability,'0');
