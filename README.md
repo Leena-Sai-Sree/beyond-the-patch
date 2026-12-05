@@ -1,5 +1,5 @@
 # Beyond the Patch 
-
+ 
 ## Evaluating Evidence Requirements for Closing Known-Exploited Vulnerabilities
 
 **Working research title**
