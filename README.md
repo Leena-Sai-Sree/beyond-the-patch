@@ -173,7 +173,7 @@ replace the historical protocol or declare the main-study method frozen.
 Publication and conference submission will depend on the completed
 research, supervisor review, and suitable venue requirements.
 
-## Current Progress
+## Current Progress 
 
 Status updated November 21, 2026:
 
