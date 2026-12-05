@@ -207,9 +207,7 @@ Outstanding source decisions limit claims that guidance is absent. The
 comparison is an exploratory synthesis of dated source sets; the project is
 not yet a completed or independently validated study.
 
-See the [November 21 review guide](START-HERE-2026-11-21.md) for the new files
-and the [source decisions](research-notes/pilot-source-decisions-2026-11-21.md)
-for remaining retrieval and compatibility questions.
+The [five-case comparison](analysis/pilot-comparison-2026-11-21.md) shows which sources support each score. The [source decisions](research-notes/pilot-source-decisions-2026-11-21.md) explain which documents were included and where access or version limits affect interpretation.
 
 ## Next Steps
 
