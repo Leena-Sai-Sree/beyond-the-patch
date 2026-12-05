@@ -12,7 +12,9 @@
 | School | School for Professional Studies |
 | Supervisor | Maria Weber, Program Director of Cybersecurity |
 | Appointment period | October 5–December 18, 2026 |
-| Research status | Five-case pilot analysis and paper draft prepared; source and coding review ongoing |
+| Research status | Five-case pilot report prepared for supervisor review on December 5, 2026. Twenty additional CVEs have initial source observations. |
+
+Read the [five-case report](deliverables/five-case-pilot-report.md) or the [December 5 research update](December-Research-Update.md).
 
 ## Project Overview
 
@@ -92,7 +94,7 @@ November 21 is the synthesis date, not a new common source-observation date.
 
 ### Sources
 
-Planned source types include:
+The pilot drew on the following source types.
 
 - Official vendor security advisories
 - Government and CSIRT advisories or alerts
@@ -106,10 +108,9 @@ sections.
 Working source inclusion and linked-document boundaries are documented in
 the research protocol and refined during the pilot.
 
-## Proposed Evidence Taxonomy
+## Evidence categories
 
-The following categories form an initial framework for coding guidance.
-Definitions and category boundaries will be tested during the pilot.
+The pilot applied seven categories to each included document.
 
 | Code | Category | Proposed focus |
 |---|---|---|
@@ -160,7 +161,7 @@ replace the historical protocol or declare the main-study method frozen.
 - Select an appropriate agreement measure after the coding design is fixed.
 - Report limitations affecting reproducibility and interpretation.
 
-## Planned Deliverables
+## Study deliverables
 
 - Research protocol and coding guide
 - Literature review and source register
@@ -173,58 +174,31 @@ replace the historical protocol or declare the main-study method frozen.
 Publication and conference submission will depend on the completed
 research, supervisor review, and suitable venue requirements.
 
-## Current Progress 
+## Current Progress
 
-Status updated November 21, 2026:
+The December 5 report covers five cases, 37 case and document-version units, and 259 primary coding records. Seven conditional MOVEit records are analyzed separately. Two cases contain evidence for a technical response transition. None of the five primary source sets earned closure credit when the definition required an administrative decision. Excluding the historically coded PAN-OS source S010, whose exact original capture is unavailable, leaves MOVEit as the sole positive technical case.
 
-- The [combined pilot dataset](data/pilot-records-2026-11-21.csv) contains
-  259 records: 231 earlier records and 28 new records from four retained sources.
-  Original scores and dated series remain identifiable.
-- The [five-case comparison](analysis/pilot-comparison-2026-11-21.md) reports
-  actionability and evidence specificity separately, with sources for each maximum.
-- The [source register](data/pilot-source-register-2026-11-21.md) covers
-  37 case and document-version units. Exact raw versions or the KEV snapshot
-  are retained for 22 units; 15 lack the exact original raw version.
-- The [revision memo](analysis/pilot-revision-memo-2026-11-21.md) applies
-  the accepted MOVEit technical-disposition decision, fixes its later sensitivity
-  comparison and records a proposed Log4j recovery correction. Seven MOVEit
-  extortion-scenario records remain separate from the primary dataset.
-- Eight historical PAN-OS captures have been recovered and checked against
-  their recorded hashes. The original S010 raw capture remains unavailable.
-- A [paper draft](deliverables/research-paper-draft-2026-11-21.md),
-  [closure review checklist](deliverables/closure-checklist-2026-11-21.md)
-  and [presentation notes](deliverables/presentation-notes-2026-11-21.md)
-  are prepared for review.
-- The [related-work appraisal](research-notes/related-work-appraisal-2026-11-21.md)
-  extends the seed review through targeted reading of three research papers.
-  It remains a scoped review, not an exhaustive literature search.
-- [Validation checks](analysis/pilot-validation-2026-11-21.json) passed for
-  counts, identifiers, score ranges, category grids, calculations and captured-byte
-  hashes. These checks do not establish independent coding agreement.
+The [December coding review](analysis/pilot-coding-review-december.md) documents the 28 records added in November and the December 4 acceptance of the Log4j recovery correction. The [closure review record](deliverables/closure-review-record-december.md) and [presentation brief](deliverables/pilot-presentation-brief.md) accompany the paper. The [20-case extension](methodology/expansion-selection-2026-12-05.md) has initial source observations. Its cases are outside the pilot counts.
 
-The 28 new rows and proposed Log4j correction still need researcher review.
-Outstanding source decisions limit claims that guidance is absent. The
-comparison is an exploratory synthesis of dated source sets; the project is
-not yet a completed or independently validated study.
+### November dataset and validation
 
-The [five-case comparison](analysis/pilot-comparison-2026-11-21.md) shows which sources support each score. The [source decisions](research-notes/pilot-source-decisions-2026-11-21.md) explain which documents were included and where access or version limits affect interpretation.
+The [primary records](data/pilot-records-2026-11-21.csv), [comparison](analysis/pilot-comparison-2026-11-21.md), [source register](data/pilot-source-register-2026-11-21.md), and [revision memo](analysis/pilot-revision-memo-2026-11-21.md) document the original scores, source versions, and sensitivity analyses. Exact captures or the KEV snapshot were retained for 22 of 37 scored units. The [related-work appraisal](research-notes/related-work-appraisal-2026-11-21.md) describes the literature reviewed.
+
+From the repository root, run:
+
+```sh
+node analysis/check-pilot-2026-11-21.mjs
+```
+
+The public script checks the pilot records and recalculates summary maxima and contributing sources. The [November validation record](analysis/pilot-validation-2026-11-21.json) separately reports checks against retained captures and manifests. Its capture count counts files in that historical hash check. The source register reports exact-version availability by scored unit.
 
 ## Next Steps
 
-1. Review the 28 new coding records and accept or revise the proposed Log4j
-   recovery correction.
-2. Resolve outstanding source decisions and apply the category and version
-   rules consistently across the earlier records. Record any limits that remain.
-3. Finalize the method and findings after the coding review. Independent coding,
-   if available, must be reported separately from researcher review.
-4. Obtain supervisor feedback on the paper and closure checklist, then revise
-   the findings and practical recommendations.
-5. Prepare the final presentation, check references and counts, and complete
-   submission and institutional evidence retention by December 18.
+1. Record the disposition of the [outstanding source searches](research-notes/pilot-source-decisions-2026-11-21.md) and their effect on recovery and closure findings.
+2. Obtain supervisor feedback on the paper and checklist, then revise the interpretation where warranted.
+3. Prepare the final presentation, verify references and counts, and complete submission and institutional evidence retention.
 
-The [November 21 progress record](weekly-progress/2026-11-21-pilot-review.md)
-sets out proposed review periods. Earlier dated records remain the history of
-the work completed at those stages.
+The [November 21 progress record](weekly-progress/2026-11-21-pilot-review.md) preserves the earlier review schedule. The branch `backup-before-nov9-reset` is a historical snapshot of the November 9 work.
 
 ## Repository Structure
 
